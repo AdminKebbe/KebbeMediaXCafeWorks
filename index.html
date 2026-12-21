@@ -25,15 +25,38 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .v{border:0;border-radius:14px;text-align:left;align-items:flex-start}
 dialog{background:var(--bg);border:0;border-radius:14px;padding:12px;max-width:92vw}video{display:block;max-width:100%;max-height:75vh;margin-top:8px}dialog::backdrop{background:#000c}
 #grid.img{display:block;columns:3 150px;column-gap:8px}.img .v{display:block;width:100%;aspect-ratio:auto;padding:0;margin:0 0 8px;background:none}.img img{display:block;width:100%}#big{display:block;max-width:100%;max-height:75vh;margin-top:8px}[hidden]{display:none!important}
+.km{display:flex;align-items:center;gap:10px;margin:0 0 22px;color:var(--ink);text-decoration:none;font-size:20px}
+.km svg{height:34px;width:auto;fill:var(--acc)}.km b{font-weight:800}
+.kinfo{margin-top:56px;padding-top:28px;border-top:2px solid var(--ink)}
+.kinfo h2{font-size:clamp(1.8rem,6vw,2.6rem);line-height:1;margin:0 0 6px;color:var(--acc)}
+.kinfo p{margin:0 0 18px}
+.kl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.kl a{overflow-wrap:anywhere;display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none}
+.kl small{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}
+.kcta{display:inline-flex;align-items:center;min-height:48px;margin-top:18px;padding:0 22px;border-radius:99px;background:var(--acc);color:var(--on);text-decoration:none;font-weight:800}
 </style>
 </head>
 <body>
 <main>
+<a class="km" href="https://www.instagram.com/kebbemedia" target="_blank" rel="noopener" aria-label="Kebbe Media"><svg viewBox="0 0 584 718" aria-hidden="true"><path d="M0 0H140Q158 0 158 18V580H0Z"/><path d="M158 15V405L338 690Q358 718 392 718H583Z"/><path d="M0 535L410 22Q430 0 456 0H566L123 570Q113 580 100 580H0Z"/></svg><span><b>Kebbe</b> Media</span></a>
 <h1>Kebbe Media x Xtra Cafein</h1>
 <p>Selected work. Tap anything to view it.</p>
 <nav id="nav"></nav>
 <div id="grid"></div>
 <button id="more">Show more</button>
+<section class="kinfo" id="contact">
+<h2>Kebbe Media</h2>
+<p>Creative. Media. Production. One partner for strategy, content, production and digital, from first brief to final delivery. Bahrain · KSA · GCC · Beyond.</p>
+<div class="kl">
+<a href="tel:+97338440036"><small>Bahrain</small>+973 3844 0036</a>
+<a href="tel:+966558562358"><small>KSA</small>+966 55 856 2358</a>
+<a href="https://wa.me/97338440036" target="_blank" rel="noopener"><small>WhatsApp</small>+973 3844 0036</a>
+<a href="mailto:info@kebbemedia.com"><small>Email</small>info@kebbemedia.com</a>
+<a href="https://www.instagram.com/kebbemedia" target="_blank" rel="noopener"><small>Instagram</small>instagram.com/kebbemedia</a>
+<a href="https://www.linkedin.com/company/kebbemedia" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/company/kebbemedia</a>
+</div>
+<a class="kcta" href="https://wa.me/97338440036" target="_blank" rel="noopener">Start a project →</a>
+</section>
 </main>
 <dialog id="d"><form method="dialog"><button>Close</button></form><video id="p" controls playsinline></video><img id="big" alt="Post"></dialog>
 <script>
